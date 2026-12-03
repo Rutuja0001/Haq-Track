@@ -7,7 +7,7 @@
 Haq Track is a multilingual (English, Hindi, Marathi) web app that helps citizens of Maharashtra track the legal deadline for government services under the **Maharashtra Right to Public Services Act, 2015**, get reminded before deadlines and certificate expiries, understand rejections, and prepare first appeals.
 
 **Live demo:** https://haq-track-105961788207.asia-southeast1.run.app/
-**Demo video:** [add link or delete this line]
+
 
 > Assistive tool, not legal advice. Always verify deadlines, fees and required documents on the official Aaple Sarkar portal.
 
