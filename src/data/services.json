@@ -1,0 +1,238 @@
+{
+  "actName": {
+    "en": "Maharashtra Right to Public Services Act, 2015",
+    "hi": "महाराष्ट्र लोक सेवा अधिकार अधिनियम, 2015",
+    "mr": "महाराष्ट्र लोकसेवा हक्क अधिनियम, २०१५"
+  },
+  "portal": {
+    "name": "Aaple Sarkar",
+    "url": "https://aaplesarkar.mahaonline.gov.in/"
+  },
+  "services": [
+    {
+      "id": "income_certificate",
+      "aliases": [
+        "Income Certificate",
+        "Utpanna Dakhla",
+        "उत्पन्न प्रमाणपत्र",
+        "आय प्रमाण पत्र",
+        "Age/Income Certificate"
+      ],
+      "name": {
+        "en": "Income Certificate",
+        "hi": "आय प्रमाण पत्र",
+        "mr": "उत्पन्न प्रमाणपत्र"
+      },
+      "department": {
+        "en": "Revenue Department",
+        "hi": "राजस्व विभाग",
+        "mr": "महसूल विभाग"
+      },
+      "deadlineDays": 15,
+      "designatedOfficer": {
+        "en": "Tehsildar / Naib Tehsildar",
+        "hi": "तहसीलदार / नायब तहसीलदार",
+        "mr": "तहसीलदार / नायब तहसीलदार"
+      },
+      "firstAppellateAuthority": {
+        "en": "Sub-Divisional Officer (SDO)",
+        "hi": "उप-विभागीय अधिकारी (SDO)",
+        "mr": "उपविभागीय अधिकारी (प्रांताधिकारी)"
+      },
+      "secondAppellateAuthority": null,
+      "validityDays": 365,
+      "validityLabel": {
+        "en": "1 year (or 3 years if notified for specific schemes; check printed certificate)",
+        "hi": "1 वर्ष (या विशिष्ट योजनाओं के लिए अधिसूचित होने पर 3 वर्ष; मुद्रित प्रमाणपत्र देखें)",
+        "mr": "१ वर्ष (किंवा विशिष्ट योजनांसाठी अधिसूचित असल्यास ३ वर्षे; मुद्रित प्रमाणपत्र तपासा)"
+      },
+      "feeInr": null,
+      "portalUrl": "https://aaplesarkar.mahaonline.gov.in/",
+      "requiredDocuments": [
+        {
+          "id": "identity_proof",
+          "name": {
+            "en": "Government-issued Photo Identity Proof (e.g. Ration Card, Voter ID, PAN, Passport)",
+            "hi": "सरकारी फोटो पहचान पत्र (जैसे राशन कार्ड, मतदाता पहचान पत्र, पैन, पासपोर्ट)",
+            "mr": "शासकीय फोटो ओळखपत्र (उदा. रेशन कार्ड, मतदार ओळखपत्र, पॅन, पासपोर्ट)"
+          },
+          "keywords": ["identity", "aadhaar", "ration card", "voter", "pan", "passport", "driving licence", "photo id", "passport-size photo"]
+        },
+        {
+          "id": "address_proof",
+          "name": {
+            "en": "Address Proof (Electricity Bill, Water Bill, Telephone Bill, or Rent Receipt)",
+            "hi": "पता प्रमाण (बिजली बिल, पानी बिल, टेलीफोन बिल या किराया रसीद)",
+            "mr": "पत्त्याचा पुरावा (वीज बिल, पाणीपट्टी, टेलिफोन बिल किंवा घरभाडे पावती)"
+          },
+          "keywords": ["address", "electricity", "bill", "water", "telephone", "mobile bill", "rent agreement", "rent", "bank passbook", "ration card", "residence"]
+        },
+        {
+          "id": "income_proof",
+          "name": {
+            "en": "Income Proof (Salary Slip / Form 16 / Talathi Income Report / ITR)",
+            "hi": "आय का प्रमाण (वेतन पर्ची / फॉर्म 16 / तलाठी आय रिपोर्ट / आईटीआर)",
+            "mr": "उत्पन्नाचा पुरावा (पगार पत्रक / फॉर्म १६ / तलाठी उत्पन्न अहवाल / आयकर विवरणपत्र)"
+          },
+          "keywords": ["salary", "form 16", "talathi", "itr", "income tax return", "income", "statement", "pay slip", "bank passbook", "7/12", "8a"]
+        },
+        {
+          "id": "self_declaration",
+          "name": {
+            "en": "Signed Self-Declaration (Swyamghoshanapatra)",
+            "hi": "हस्ताक्षरित स्व-घोषणा पत्र (स्वयंघोषणापत्र)",
+            "mr": "स्वाक्षरी केलेले स्वयंघोषणापत्र"
+          },
+          "keywords": ["declaration", "swayamghoshana", "self declaration", "undertaking", "affidavit"]
+        }
+      ]
+    },
+    {
+      "id": "caste_certificate",
+      "aliases": [
+        "Caste Certificate",
+        "Jat Pramanpatra",
+        "जात प्रमाणपत्र",
+        "जाति प्रमाण पत्र"
+      ],
+      "name": {
+        "en": "Caste Certificate",
+        "hi": "जाति प्रमाण पत्र",
+        "mr": "जात प्रमाणपत्र"
+      },
+      "department": {
+        "en": "Revenue / Social Justice Department",
+        "hi": "राजस्व / सामाजिक न्याय विभाग",
+        "mr": "महसूल / सामाजिक न्याय विभाग"
+      },
+      "deadlineDays": 45,
+      "designatedOfficer": {
+        "en": "Sub-Divisional Officer (SDO) / Competent Authority",
+        "hi": "उप-विभागीय अधिकारी (SDO) / सक्षम प्राधिकारी",
+        "mr": "उपविभागीय अधिकारी / सक्षम प्राधिकारी"
+      },
+      "firstAppellateAuthority": {
+        "en": "District Collector / Scrutiny Committee (verify category)",
+        "hi": "जिला कलेक्टर / जांच समिति (श्रेणी सत्यापित करें)",
+        "mr": "जिल्हाधिकारी / जात पडताळणी समिती (प्रवर्ग तपासा)"
+      },
+      "secondAppellateAuthority": null,
+      "validityDays": null,
+      "validityLabel": null,
+      "feeInr": null,
+      "portalUrl": "https://aaplesarkar.mahaonline.gov.in/",
+      "requiredDocuments": [
+        {
+          "id": "identity_proof",
+          "name": {
+            "en": "Applicant Photo Identity Proof",
+            "hi": "आवेदक का फोटो पहचान पत्र",
+            "mr": "अर्जदाराचे फोटो ओळखपत्र"
+          },
+          "keywords": ["identity", "aadhaar", "voter", "passport", "pan", "driving licence", "photo id", "passport-size photo"]
+        },
+        {
+          "id": "address_proof",
+          "name": {
+            "en": "Residence / Address Proof in Maharashtra",
+            "hi": "महाराष्ट्र में निवास / पता प्रमाण",
+            "mr": "महाराष्ट्रातील रहिवासाचा / पत्त्याचा पुरावा"
+          },
+          "keywords": ["address", "residence", "ration", "electricity", "water", "telephone", "mobile", "rent agreement", "bank passbook", "bill"]
+        },
+        {
+          "id": "caste_evidence",
+          "name": {
+            "en": "Documentary Caste Evidence (School Leaving Certificate, Father/Relative Caste Certificate, or Revenue Record prior to cutoff date)",
+            "hi": "जाति का दस्तावेजी प्रमाण (स्कूल छोड़ने का प्रमाण पत्र, पिता/रिश्तेदार का जाति प्रमाण पत्र, या राजस्व रिकॉर्ड)",
+            "mr": "जातीचा दस्तऐवज पुरावा (शाळा सोडल्याचा दाखला, वडील/नातेवाईकांचा जात दाखला किंवा जुना महसूल उतारा)"
+          },
+          "keywords": ["school leaving", "lc", "bonafide", "caste", "caste validity", "7/12", "8a", "kotwal", "birth", "death", "marriage", "revenue"]
+        },
+        {
+          "id": "family_tree_affidavit",
+          "name": {
+            "en": "Genealogy / Family Tree (Vanshavali) & Self-Declaration",
+            "hi": "वंशावली (फैमिली ट्री) और स्व-घोषणा पत्र",
+            "mr": "वंशावळ (कौटुंबिक वृक्ष) आणि स्वयंघोषणापत्र"
+          },
+          "keywords": ["vanshavali", "family tree", "genealogy", "declaration", "affidavit", "death certificate"]
+        }
+      ]
+    },
+    {
+      "id": "domicile_certificate",
+      "aliases": [
+        "Domicile Certificate",
+        "Age, Nationality and Domicile Certificate",
+        "अधिवास प्रमाणपत्र",
+        "निवास प्रमाण पत्र",
+        "Rahivasi Dakhla"
+      ],
+      "name": {
+        "en": "Age, Nationality & Domicile Certificate",
+        "hi": "आयु, राष्ट्रीयता और निवास (अधिवास) प्रमाण पत्र",
+        "mr": "वय, राष्ट्रीयत्व आणि अधिवास प्रमाणपत्र"
+      },
+      "department": {
+        "en": "Revenue Department",
+        "hi": "राजस्व विभाग",
+        "mr": "महसूल विभाग"
+      },
+      "deadlineDays": 15,
+      "designatedOfficer": {
+        "en": "Tehsildar / Executive Magistrate",
+        "hi": "तहसीलदार / कार्यकारी मजिस्ट्रेट",
+        "mr": "तहसीलदार / कार्यकारी दंडाधिकारी"
+      },
+      "firstAppellateAuthority": {
+        "en": "Sub-Divisional Officer (SDO)",
+        "hi": "उप-विभागीय अधिकारी (SDO)",
+        "mr": "उपविभागीय अधिकारी (प्रांताधिकारी)"
+      },
+      "secondAppellateAuthority": null,
+      "validityDays": null,
+      "validityLabel": null,
+      "feeInr": null,
+      "portalUrl": "https://aaplesarkar.mahaonline.gov.in/",
+      "requiredDocuments": [
+        {
+          "id": "identity_proof",
+          "name": {
+            "en": "Photo Identity Proof",
+            "hi": "फोटो पहचान पत्र",
+            "mr": "फोटो ओळखपत्र"
+          },
+          "keywords": ["identity", "aadhaar", "voter", "pan", "passport", "driving licence", "ration", "passport-size photo"]
+        },
+        {
+          "id": "age_proof",
+          "name": {
+            "en": "Age / Birth Proof (Birth Certificate or School Leaving Certificate)",
+            "hi": "आयु / जन्म प्रमाण (जन्म प्रमाण पत्र या स्कूल छोड़ने का प्रमाण पत्र)",
+            "mr": "वयाचा / जन्माचा पुरावा (जन्म दाखला किंवा शाळा सोडल्याचा दाखला)"
+          },
+          "keywords": ["birth", "age", "school leaving", "lc", "ssc", "bonafide"]
+        },
+        {
+          "id": "maharashtra_stay_proof",
+          "name": {
+            "en": "Proof of Continuous Residence in Maharashtra (15 years or as required)",
+            "hi": "महाराष्ट्र में निरंतर निवास का प्रमाण (15 वर्ष या नियमानुसार)",
+            "mr": "महाराष्ट्रातील सलग वास्तव्याचा पुरावा (१५ वर्षे किंवा नियमाप्रमाणे)"
+          },
+          "keywords": ["residence", "domicile", "electricity", "water", "telephone", "rent agreement", "tax", "school", "ration", "stay", "7/12", "8a"]
+        },
+        {
+          "id": "self_declaration",
+          "name": {
+            "en": "Signed Self-Declaration (Swyamghoshanapatra)",
+            "hi": "हस्ताक्षरित स्व-घोषणा पत्र",
+            "mr": "स्वाक्षरी केलेले स्वयंघोषणापत्र"
+          },
+          "keywords": ["declaration", "swayamghoshana", "affidavit"]
+        }
+      ]
+    }
+  ]
+}

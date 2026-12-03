@@ -1,0 +1,117 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Minimal user preferences document without PII.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "preferredLang": {
+          "type": "string",
+          "enum": ["en", "hi", "mr"],
+          "maxLength": 5
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "preferredLang", "createdAt", "updatedAt"]
+    },
+    "HaqCase": {
+      "title": "HaqCase",
+      "description": "Tracked citizen service application or certificate expiry record. Never stores document images or 12-digit IDs.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "serviceId": {
+          "type": "string",
+          "enum": ["income_certificate", "caste_certificate", "domicile_certificate"],
+          "maxLength": 64
+        },
+        "applicationNumber": {
+          "type": "string",
+          "maxLength": 80,
+          "pattern": "^[a-zA-Z0-9\\-\\/\\s_]+$"
+        },
+        "applicantName": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "officeName": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "applicationDate": {
+          "type": "string",
+          "maxLength": 10,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "caseKind": {
+          "type": "string",
+          "enum": ["application", "certificate"],
+          "maxLength": 20
+        },
+        "status": {
+          "type": "string",
+          "enum": ["active", "issued", "rejected", "appealed"],
+          "maxLength": 20
+        },
+        "certificateIssueDate": {
+          "type": "string",
+          "maxLength": 10
+        },
+        "certificateExpiryDate": {
+          "type": "string",
+          "maxLength": 10
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "userId",
+        "serviceId",
+        "applicationNumber",
+        "applicantName",
+        "officeName",
+        "applicationDate",
+        "caseKind",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User language preference profile owned by authenticated user."
+    },
+    "/users/{userId}/cases/{caseId}": {
+      "schema": { "$ref": "#/entities/HaqCase" },
+      "description": "Tracked applications and certificates owned strictly by the authenticated user."
+    }
+  }
+}

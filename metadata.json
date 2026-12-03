@@ -1,0 +1,6 @@
+{
+  "name": "Haq Track",
+  "description": "Maharashtra citizen service deadline tracker, certificate expiry assistant, and right-to-service helper.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
